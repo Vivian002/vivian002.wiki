@@ -2,7 +2,7 @@
 ### **1. login**
 mysql -u username -p -h host databasename
 
-### **2. MariaDB Search**
+### **2. Search**
 **show databases;<br>**
 +--------------------+<br>
 | Database           |<br>
