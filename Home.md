@@ -3,7 +3,7 @@
 mysql -u username -p -h host databasename
 
 ### **2. MariaDB Search**
-**>>show databases;<br>**
+**show databases;<br>**
 +--------------------+<br>
 | Database           |<br>
 +--------------------+<br>
@@ -13,11 +13,11 @@ mysql -u username -p -h host databasename
 | test               |<br>
 +--------------------+<br>
 
-**>>use test; //use database**
+**use test; //use database**
 
-**>>create table board (id integer primary key, title varchar(16) default 'none');**
+**create table board (id integer primary key, title varchar(16) default 'none');**
 
-**>>show tables;<br>**
+**show tables;<br>**
 +----------------+<br>
 | Tables_in_test |<br>
 +----------------+<br>
