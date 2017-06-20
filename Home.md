@@ -44,7 +44,7 @@ mysql -u username -p -h host databasename
 
 
 ### **3. Insert**
-
+alter table board add title varChar(16);<br>
 insert into board (id, title, description )
 -> VALUES (2, "Lair of Bones", 2); 
 
