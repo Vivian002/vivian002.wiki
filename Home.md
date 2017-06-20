@@ -26,7 +26,7 @@ mysql -u username -p -h host databasename
 | t2             |<br>
 +----------------+<br>
 
-**>>desc board; //describe table<br>**
+**desc board; //describe table<br>**
 +-------------+-------------+------+-----+---------+-------+<br>
 | Field       | Type        | Null | Key | Default | Extra |<br>
 +-------------+-------------+------+-----+---------+-------+<br>
